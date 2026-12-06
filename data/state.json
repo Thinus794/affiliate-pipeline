@@ -1,16 +1,16 @@
 {
   "posted": {
     "xtool-f1": {
-      "last": "2026-12-05",
-      "count": 17
+      "last": "2026-12-06",
+      "count": 18
     },
     "tech-elevenlabs": {
-      "last": "2026-12-05",
-      "count": 17
+      "last": "2026-12-06",
+      "count": 18
     },
     "home-rotary-tool": {
-      "last": "2026-12-05",
-      "count": 17
+      "last": "2026-12-06",
+      "count": 18
     }
   },
   "history": [
@@ -266,6 +266,21 @@
     },
     {
       "date": "2026-12-05",
+      "id": "home-rotary-tool",
+      "youtube": ""
+    },
+    {
+      "date": "2026-12-06",
+      "id": "xtool-f1",
+      "youtube": ""
+    },
+    {
+      "date": "2026-12-06",
+      "id": "tech-elevenlabs",
+      "youtube": ""
+    },
+    {
+      "date": "2026-12-06",
       "id": "home-rotary-tool",
       "youtube": ""
     }
